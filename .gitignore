@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Runtime uploads
+uploads/*
+!uploads/.gitkeep
+
+# Kept on this PC only: report (personal details) and images of unknown origin
+docs/*.pdf
+docs/*.docx
+Sample/
